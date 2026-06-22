@@ -1,0 +1,5 @@
+vendor/
+lib/
+*.zip
+*.log
+.DS_Store

@@ -1,0 +1,13 @@
+{
+    "name": "net-ctrl/osticket-auth-saml",
+    "description": "SAML 2.0 authentication plugin for osTicket",
+    "type": "osticket-plugin",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4",
+        "onelogin/php-saml": "^4.1"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
